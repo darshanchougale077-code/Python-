@@ -1,0 +1,12 @@
+def my_list():
+    list=[]
+    for i in range(0,4):
+        a =int(input("Enter the number :"))
+        list.append(a)
+    print(list)
+    largest=list[0]
+    for num in list:
+        if num<largest:
+            largest=num
+    print(largest)
+my_list()            
